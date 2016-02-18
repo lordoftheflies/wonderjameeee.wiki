@@ -1,6 +1,9 @@
 ## Architecture
 ![Architecture of the server.](http://www.gliffy.com/go/publish/image/10030153/L.png)
 
+## Data model
+![Entity-relationship](http://www.gliffy.com/go/publish/image/10033585/L.png)
+
 ## Minimal system requirements
 
 ### Ubuntu Server (CLI) Installation
