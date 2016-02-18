@@ -1,6 +1,5 @@
 ## Architecture
-
-<script src="https://www.gliffy.com/diagramEmbed.js" type="text/javascript"></script><script type="text/javascript">gliffy_did="10030153";embedGliffy();</script>
+![Architecture of the server.](http://www.gliffy.com/go/publish/image/10030153/L.png)
 
 ## Minimal system requirements
 
