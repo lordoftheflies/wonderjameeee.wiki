@@ -2,6 +2,8 @@ _Ez a dokumentum a Topflavon alkalmazás kiszolgálójának adminisztrációját
 
 ## DNS konfiguráció
 
+[A rendszerhez jelenleg a DoclerNet Hosting DNS szolgáltatását használja a működéshez, a konfiguráció Jung Krisztina felhasználói fiókjából érhető el.](https://www.doclernet.hu/clientarea/services/dns/2409/&act=dns_manage&domain_id=1373)
+
 ### SOA Record
 
 | Név | Prioritás | TTL | Típus | Adat |	
