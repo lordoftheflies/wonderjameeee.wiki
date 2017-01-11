@@ -61,7 +61,7 @@ A Rekordok
 
 | Név | Prioritás | TTL | Típus | Adat |
 | :-- | :-- | :-- | :-- | :-- |
-| **<Reverse DNS cím>**.in-addr.arpa | 0 | 3600 | PTR | box.topflavon.net. |
+| **Reverse DNS címének első 3 octetje fordított sorrendben**.in-addr.arpa | 0 | 3600 | PTR | box.topflavon.net. |
 
 ## Email server
 
