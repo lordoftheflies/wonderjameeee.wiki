@@ -31,10 +31,10 @@ A Rekordok
 | :-- | :-- | :-- | :-- | :-- |	
 | topflavon.net | 0 | 3600 | TXT | v=spf1 mx -all | 
 | _dmarc.topflavon.net | 0 | 3600 | TXT | v=DMARC1; p=quarantine | 
-| mail._domainkey.topflavon.net | 0 | 3600 | TXT | v=DKIM1; k=rsa; s=email; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA7H3JFL9YTBEt66wPGaes/UhdBywLMdczL33mktGV+0tyzPEuphv+BoigGM1DLIfsa1UF4YSkb5S/Ejt8NaY8zyFBRPlvyGdrSwbNwIO+wMB4BKzInTpUbPFoAgjFqZ2Fs4CnBilE5zBi36JodfQtz+3bgVmH1/PRQp58BKxJe0ZAmAmjnzPWFm61 | 
+| mail._domainkey.topflavon.net | 0 | 3600 | TXT | v=DKIM1; k=rsa; s=email; p=**<DNSSec key>** | 
 | box.topflavon.net | 0 | 3600 | TXT | v=spf1 mx -all | 
 | _dmarc.box.topflavon.net | 0 | 3600 | TXT | v=DMARC1; p=quarantine | 
-| mail._domainkey.box.topflavon.net | 0 | 3600 | TXT | v=DKIM1; k=rsa; s=email;p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA7H3JFL9YTBEt66wPGaes/UhdBywLMdczL33mktGV+0tyzPEuphv+BoigGM1DLIfsa1UF4YSkb5S/Ejt8NaY8zyFBRPlvyGdrSwbNwIO+wMB4BKzInTpUbPFoAgjFqZ2Fs4CnBilE5zBi36JodfQtz+3bgVmH1/PRQp58BKxJe0ZAmAmjnzPWFm61 | 
+| mail._domainkey.box.topflavon.net | 0 | 3600 | TXT | v=DKIM1; k=rsa; s=email;p=**<DNSSec key>** | 
 | ns1.box.topflavon.net | 0 | 3600 | TXT | v=spf1 -all
 | _dmarc.ns1.box.topflavon.net | 0 | 3600 | TXT | v=DMARC1; p=reject
 | ns2.box.topflavon.net | 0 | 3600 | TXT | v=spf1 -all | 
