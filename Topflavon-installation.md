@@ -22,8 +22,8 @@ A Rekordok
 | Név | Prioritás | TTL | Típus | Adat |	
 | :-- | :-- | :-- | :-- | :-- |		
 | topflavon.net | 10 | 3600 | MX | box.topflavon.net. | 
-| box.topflavon.net | 10 | 3600	MX | box.topflavon.net. | 
-| www.topflavon.net | 10 | 3600	MX | box.topflavon.net. | 
+| box.topflavon.net | 10 | 3600 | MX | box.topflavon.net. | 
+| www.topflavon.net | 10 | 3600 | MX | box.topflavon.net. | 
 
 ### TXT Rekordok
 
