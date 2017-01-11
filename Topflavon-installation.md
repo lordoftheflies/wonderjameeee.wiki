@@ -31,10 +31,10 @@ A Rekordok
 | :-- | :-- | :-- | :-- | :-- |	
 | topflavon.net | 0 | 3600 | TXT | v=spf1 mx -all | 
 | _dmarc.topflavon.net | 0 | 3600 | TXT | v=DMARC1; p=quarantine | 
-| mail._domainkey.topflavon.net | 0 | 3600 | TXT | v=DKIM1; k=rsa; s=email; p=**<DNSSec kulcs>** | 
+| mail._domainkey.topflavon.net | 0 | 3600 | TXT | v=DKIM1; k=rsa; s=email; p=**DNSSec kulcs** | 
 | box.topflavon.net | 0 | 3600 | TXT | v=spf1 mx -all | 
 | _dmarc.box.topflavon.net | 0 | 3600 | TXT | v=DMARC1; p=quarantine | 
-| mail._domainkey.box.topflavon.net | 0 | 3600 | TXT | v=DKIM1; k=rsa; s=email;p=**<DNSSec kulcs>** | 
+| mail._domainkey.box.topflavon.net | 0 | 3600 | TXT | v=DKIM1; k=rsa; s=email;p=**DNSSec kulcs** | 
 | ns1.box.topflavon.net | 0 | 3600 | TXT | v=spf1 -all
 | _dmarc.ns1.box.topflavon.net | 0 | 3600 | TXT | v=DMARC1; p=reject
 | ns2.box.topflavon.net | 0 | 3600 | TXT | v=spf1 -all | 
