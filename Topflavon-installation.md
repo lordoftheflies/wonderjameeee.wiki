@@ -2,6 +2,12 @@ _Ez a dokumentum a Topflavon alkalmazás kiszolgálójának adminisztrációját
 
 ## DNS konfiguráció
 
+### SOA Record
+
+| Név | Prioritás | TTL | Típus | Adat |	
+| :-- | :-- | :-- | :-- | :-- |		
+| topflavon.net | 0 | 3600 | SOA | ns1.box.topflavon.net **Hostmaster domén** (2016071444; Serial 10800; Update 3600; Retry 1814400; Expire 7200 Minimum TTL) |
+
 ### NS Rekordok
 
 | Név | Prioritás | TTL | Típus | Adat |	
