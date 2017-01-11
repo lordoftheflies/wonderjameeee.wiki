@@ -65,18 +65,43 @@ A Rekordok
 | :-- | :-- | :-- | :-- | :-- |
 | **Reverse DNS címének első 3 octetje fordított sorrendben**.in-addr.arpa | 0 | 3600 | PTR | box.topflavon.net. |
 
+## Operációs rendszer
+
+A Topflavon szerver működtetéséhez Linux alapú operációs rendszerre van szükség.
+
+A rendszer és ezen leírás Ubuntu 14.04 LTS Server kiadáshoz készült.
+
 ## Email server
 
 A rendszer az emailezéshez a [mailinabox v0.21b](https://mailinabox.email/) önálló email szervert használja.
 Telepítési instrukciók a termék releváns oldalán: https://mailinabox.email/guide.html
 
+### Tanúsítványok
+
+A rendszer a [NetLock Kft.](https://www.netlock.hu/) által megadott tanúsítványokat használja.
+
+A tanúsíványokat a szerver /home/user-data/ssl/ könyvtárba kell másolni.[A tanúsítványok itt találhatóak.](https://github.com/lordoftheflies/wonderjam/tree/master/certificate)
+
 ## Adatbázis szerver
 
-A rendszer adatait egy PostgreSQL 9.4 adatbázis szerveren tárolja, melyet lokálisan az 5432 TCP portra konfigurálunk.
+A rendszer adatait egy PostgreSQL 9.4 adatbázis szerveren tárolja, melyet lokálisan az 5432 TCP portra kell konfigurálni, és engedélyezni a TCP kapcsolatok figyelését minden kéréshez.
+
+Ehhez a szerver kövezkező fájljait kell felülírni:
+* /etc/postgresql/9.4/main/pg_hba.conf kell felülírni [ezen fájllal](https://github.com/lordoftheflies/wonderjam/blob/master/configuration/pg_hba.conf)
+* /etc/postgresql/9.4/main/pg_hba.conf kell felülírni [ezen fájllal](https://github.com/lordoftheflies/wonderjam/blob/master/configuration/postgresql.conf)
+
+A rendszer működéséhez az létre kell hozni egy a PostgreSQL szerveren egy szerepkört, és egy adatbázist, melynek a szerepkör a tulajdonosa.
+* Szerepkör neve: topflavon
+* Szerepkör jelszó: qwe123
+* Adatbázis neve: topflavon
 
 ## Alkalmazásszerver
 
 A rendszer [Wildfly alkalmazásszerver 10.0.1.Final](http://wildfly.org/) verzióját használja.
+
+Az alkalmazásszerver telepítését [ezen leírás](http://developer-should-know.com/post/134394533957/how-to-install-wildfly-on-ubuntu) alapján célszerű végezni.
+
+A szerver konfigurálásához a Wildfly telepítés könyvtára alatt ./standalone/configuration/standalone.xml fájl felül kell írni [ezen fájllal](https://github.com/lordoftheflies/wonderjam/blob/master/configuration/standalone.xml).
 
 ## Webszerver
 
