@@ -1,4 +1,4 @@
-_Ez a dokumentum a Topflavon alkalmazás kiszolgálójának adminisztrációját írja le._
+_Ez a dokumentum a Topflavon alkalmazás kiszolgálójának installációját írja le._
 
 ## DNS konfiguráció
 
@@ -68,18 +68,17 @@ A Rekordok
 ## Email server
 
 A rendszer az emailezéshez a [mailinabox v0.21b](https://mailinabox.email/) önálló email szervert használja.
-
 Telepítési instrukciók a termék releváns oldalán: https://mailinabox.email/guide.html
 
 ## Adatbázis szerver
 
-A rendszer adatait egy PostgreSQL 9.4 adatbázis szerveren tárolja.
+A rendszer adatait egy PostgreSQL 9.4 adatbázis szerveren tárolja, melyet lokálisan az 5432 TCP portra konfigurálunk.
 
 ## Alkalmazásszerver
 
-A rendszer Wildfly 10.0.1.Final alkalmazásszervert használja.
+A rendszer [Wildfly alkalmazásszerver 10.0.1.Final](http://wildfly.org/) verzióját használja.
 
 ## Webszerver
 
 A mailinabox által telepített Nginx 1.0.6 felelős a rendszer minden aldoménjének kiszolgálásáért.
-
+A mailinabox Nginx konfigurációs fájlja a /etc/nginx/conf.d/local.conf útvonalon található, ezt kell felülírni [ezen](https://github.com/lordoftheflies/wonderjam/blob/master/configuration/local.conf) konfigurációs fájllal.
