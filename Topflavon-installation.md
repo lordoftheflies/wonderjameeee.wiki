@@ -13,9 +13,9 @@ A Rekordok
 
 | Név | Prioritás | TTL | Típus | Adat |	
 | :-- | :-- | :-- | :-- | :-- |		
-| www.topflavon.net | 0 | 3600 | A | **<Kiszolgáló publikus IP címe>** | 
-| box.topflavon.net | 0 | 3600 | A | **<Kiszolgáló publikus IP címe>** | 
-| topflavon.net | 0 | 3600 | A | **<Kiszolgáló publikus IP címe>** | 
+| www.topflavon.net | 0 | 3600 | A | **Kiszolgáló publikus IP címe** | 
+| box.topflavon.net | 0 | 3600 | A | **Kiszolgáló publikus IP címe** | 
+| topflavon.net | 0 | 3600 | A | **Kiszolgáló publikus IP címe** | 
 
 ### MX Rekordok
 
