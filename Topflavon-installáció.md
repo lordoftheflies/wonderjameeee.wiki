@@ -107,3 +107,10 @@ A szerver konfigurálásához a Wildfly telepítés könyvtára alatt ./standalo
 
 A mailinabox által telepített Nginx 1.0.6 felelős a rendszer minden aldoménjének kiszolgálásáért.
 A mailinabox Nginx konfigurációs fájlja a /etc/nginx/conf.d/local.conf útvonalon található, ezt kell felülírni [ezen](https://github.com/lordoftheflies/wonderjam/blob/master/configuration/local.conf) konfigurációs fájllal.
+
+# Alkalmazás telepítése
+
+Az alkalmazás telepítéséhez 
+* a telepített Wildfly Administration Console-ján telepíteni kell a 2.0.3-as kiadását a Topflavon kiszolgálónak, amely [innen tölthető le].
+* a webszerverre telepíteni kell a Topflavon weboldalt, mely [innen tölthető le](https://github.com/lordoftheflies/wonderjam/releases/download/v2.0.3/wonderjam-app-2.0.3.zip). A telepítéshez a letöltött tömörített fájlt ki kell csomagolni a szerver /home/user-data/www/www.topflavon.net/ könyvtárába, user-data tulajdonossal.
+* Az adatbázis inicializációs adatait az adatbázisba kell importálni. Az adatok SQL szkriptje [itt található](https://github.com/lordoftheflies/wonderjam/blob/master/topflavon-2016-11-08.sql).
