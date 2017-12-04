@@ -88,7 +88,7 @@ A rendszer adatait egy PostgreSQL 9.4 adatbázis szerveren tárolja, melyet lok�
 
 Ehhez a szerver kövezkező fájljait kell felülírni:
 * /etc/postgresql/9.4/main/pg_hba.conf kell felülírni [ezen fájllal](https://github.com/lordoftheflies/wonderjam/blob/master/configuration/pg_hba.conf)
-* /etc/postgresql/9.4/main/pg_hba.conf kell felülírni [ezen fájllal](https://github.com/lordoftheflies/wonderjam/blob/master/configuration/postgresql.conf)
+* /etc/postgresql/9.4/main/postgresql.conf kell felülírni [ezen fájllal](https://github.com/lordoftheflies/wonderjam/blob/master/configuration/postgresql.conf)
 
 A rendszer működéséhez az létre kell hozni egy a PostgreSQL szerveren egy szerepkört, és egy adatbázist, melynek a szerepkör a tulajdonosa.
 * Szerepkör neve: topflavon
